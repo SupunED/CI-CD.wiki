@@ -1,4 +1,4 @@
-# Tutorial: Fetting started
+# Tutorial: Getting started
 
 1. Clone the repository and install the HealthPlus app in your Android device
 2. Open the app and visit the Register UI
