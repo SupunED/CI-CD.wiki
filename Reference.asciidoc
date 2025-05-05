@@ -32,3 +32,14 @@ This is the data model used in the HealthPlus Android application.
 * All data is scoped under each user's UID.
 * Firebase security rules ensure data isolation and access control.
 * Emergency info is user-editable from within the app.
+
+
+
+# API Reference
+
+- **Nutrition API**: https://api.calorieninjas.com/v1/nutrition?query=
+- **AQI API**: https://api.api-ninjas.com/v1/airquality?city=
+
+Authentication via headers:
+`X-Api-Key: your-api-key`
+
