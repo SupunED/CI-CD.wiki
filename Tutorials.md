@@ -10,5 +10,5 @@
 1. Open the HealthPlus app and log in.
 2. Tap the "BMI Calculator" from the side navigation drawer.
 3. Enter your height in Metres and weight in Kilos.
-4. Tap "Calculate" to view your BMI and the corresponding BMI level such as 'Underweight', 'Normal', 'Overweight', 'Obese'.
+4. Tap "Calculate" to view your BMI and the corresponding BMI level such as `Underweight`, `Normal`, `Overweight`, `Obese`.
 
