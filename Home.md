@@ -1,6 +1,6 @@
 # 🏥 HealthPlus – Micro SaaS Android App
 
-**HealthPlus** is a modern, cloud-connected Android application that helps users stay healthy, safe, and informed. Developed as part of the *Advanced DevOps Practices for Enterprise-Scale Micro SaaS Development* course (IT31023), the app integrates essential health utilities with real-time APIs and Firebase backend services.
+**HealthPlus** is a modern, cloud-connected Android application that helps users stay healthy, safe, and informed. Developed as part of the *Advanced DevOps Practices for Enterprise-Scale Micro SaaS Development* assignment, the app integrates essential health utilities with real-time APIs and Firebase backend services.
 
 ---
 
